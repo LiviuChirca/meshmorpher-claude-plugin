@@ -12,7 +12,14 @@ so on other systems the server fails to start.
 ## Using it
 
 1. Install and start Mesh Morpher and activate your licence.
-2. Enable this plugin in Claude Code or in a Cowork session that runs on your computer.
+2. Install the plugin. In Claude Code:
+
+   ```
+   /plugin marketplace add LiviuChirca/meshmorpher-claude-plugin
+   /plugin install meshmorpher@meshmorpher
+   ```
+
+   In Cowork, enable it in a session that runs on your computer.
 3. Ask Claude to work with your mesh. The bridge tools `meshmorpher_status` and `meshmorpher_instances` show what
    is connected. `meshmorpher_launch` starts the installed app, and only when Claude calls it at your request.
 

@@ -1,0 +1,12 @@
+{
+  "name": "meshmorpher",
+  "description": "The Mesh Morpher plugin: connects Claude to the Mesh Morpher desktop app on Windows.",
+  "owner": { "name": "SC Pug Life Studio S.R.L.", "url": "https://meshmorpher.com" },
+  "plugins": [
+    {
+      "name": "meshmorpher",
+      "source": "./",
+      "description": "Connects Claude to the Mesh Morpher desktop app on Windows: graphs, sculpting, rigging, Python and the docs."
+    }
+  ]
+}
