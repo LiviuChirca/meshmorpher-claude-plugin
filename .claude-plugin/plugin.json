@@ -8,7 +8,7 @@
   "repository": "https://github.com/LiviuChirca/meshmorpher-claude-plugin",
   "license": "MIT",
   "keywords": ["3d", "mesh", "sculpting", "rigging", "metahuman", "unreal"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.meshmorpher.com",
   "supportUrl": "https://meshmorpher.com/#contact",
   "privacyPolicyUrl": "https://meshmorpher.com/page/privacy",
