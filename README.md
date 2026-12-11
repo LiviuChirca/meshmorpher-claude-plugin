@@ -20,6 +20,10 @@ so on other systems the server fails to start.
    ```
 
    In Cowork, enable it in a session that runs on your computer.
+
+   In Claude Desktop, download the `.mcpb` file from the
+   [latest release](https://github.com/LiviuChirca/meshmorpher-claude-plugin/releases/latest) and double-click it, or drag it onto
+   Settings > Extensions.
 3. Ask Claude to work with your mesh. The bridge tools `meshmorpher_status` and `meshmorpher_instances` show what
    is connected. `meshmorpher_launch` starts the installed app, and only when Claude calls it at your request.
 
