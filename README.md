@@ -1,9 +1,9 @@
-# Mesh Morpher for Claude
+# Mesh Morpher for Claude, ChatGPT and Codex
 
-This plugin connects Claude to Mesh Morpher, a Windows desktop application for mesh editing, sculpting, rigging
-and morph-target authoring. Once the plugin is enabled, Claude can inspect and edit the graph open in the running
-app, drive its sculpt and paint tools, run Python inside the app with your approval, and search the Mesh Morpher
-documentation.
+This plugin connects Claude, ChatGPT and Codex to Mesh Morpher, a Windows desktop application for mesh editing,
+sculpting, rigging and morph-target authoring. Once the plugin is enabled, the assistant can inspect and edit the
+graph open in the running app, drive its sculpt and paint tools, run Python inside the app with your approval, and
+search the Mesh Morpher documentation.
 
 The plugin is a thin connector. All of the work happens in the Mesh Morpher app on your machine, and the app
 requires a Mesh Morpher licence. The plugin works on Windows only: the bridge it starts is a Windows executable,
@@ -23,6 +23,23 @@ Claude Code can also add the bridge directly without this plugin:
 
 ```
 claude mcp add --scope user meshmorpher -- "<path to MeshMorpherMCP.exe>"
+```
+
+## ChatGPT and Codex
+
+The same folder is also a plugin for the ChatGPT desktop app and Codex.
+
+1. Add this repository as a marketplace: `codex plugin marketplace add LiviuChirca/meshmorpher-claude-plugin`
+2. Install "Mesh Morpher" from the Plugins tab in the ChatGPT desktop app on Windows, or with `/plugins` in the
+   Codex CLI.
+
+It works in local threads only. ChatGPT on the web and on mobile cannot reach the app on your computer.
+
+For the Codex IDE extension, add the bridge to `~/.codex/config.toml`:
+
+```
+[mcp_servers.meshmorpher]
+command = '<path to MeshMorpherMCP.exe>'
 ```
 
 ## What this plugin runs, reads and sends

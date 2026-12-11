@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meshmorpher",
+  "version": "1.4.0",
+  "description": "Connects ChatGPT and Codex to the Mesh Morpher desktop app on Windows: graphs, sculpting, rigging, Python and the docs.",
+  "author": { "name": "SC Pug Life Studio S.R.L.", "url": "https://meshmorpher.com" },
+  "homepage": "https://docs.meshmorpher.com",
+  "repository": "https://github.com/LiviuChirca/meshmorpher-claude-plugin",
+  "license": "MIT",
+  "keywords": ["3d", "mesh", "sculpting", "rigging", "metahuman", "unreal"],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Mesh Morpher",
+        "shortDescription": "Drive Mesh Morpher on Windows",
+        "longDescription": "Connects ChatGPT and Codex to Mesh Morpher, a desktop application for mesh editing, sculpting, rigging and morph-target authoring. Your assistant can inspect and edit the graph open in the running app, drive its sculpt and paint tools, run Python in the app with your approval, and search the documentation. Windows only: the Mesh Morpher app, with a valid licence, must be installed on the same computer.",
+        "developerName": "SC Pug Life Studio S.R.L.",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://meshmorpher.com",
+        "supportURL": "https://meshmorpher.com/#contact",
+        "privacyPolicyURL": "https://meshmorpher.com/page/privacy",
+        "termsOfServiceURL": "https://meshmorpher.com/page/terms-and-conditions",
+        "defaultPrompt": [
+          "What is open in Mesh Morpher right now?",
+          "Build a graph that imports my OBJ, smooths it and exports an FBX."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
